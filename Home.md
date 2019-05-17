@@ -74,5 +74,5 @@ readRule:
           # 在config目录下有个文件 redis.yml 文件如果要区分必须写成 redis/redis.yml
           # 注意是相对路径没有前面没有分隔符
           # 以此类推下去
-- classpath:DIYConfig.yml
+          - classpath:DIYConfig.yml
 ```
